@@ -1,0 +1,5 @@
+cmake-build-*/
+.idea/
+*.db
+*.csv
+*.pdf
